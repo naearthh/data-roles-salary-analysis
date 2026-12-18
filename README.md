@@ -85,4 +85,4 @@ data-roles-salary-analysis/
 
 - **Tools**: DataCare, SQL (Python / Jupyter Notebook), Microsoft Power BI Desktop
 - **Data Source**: MySkill E-Learning — *SQL for Data Analysis* (Rizki Basuki) | 607 Global Salary Records | Audited with DataCare
-- **Author**: Nur Nabila — [github.com/nabilaanur](https://github.com/nabilaanur)
+- **Author**: Nur Nabila — [github.com/nabilaanur]
